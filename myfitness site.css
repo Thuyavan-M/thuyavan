@@ -1,0 +1,94 @@
+/* Reset & Base Styles */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
+
+body {
+    background-color: #f4f7f6;
+    color: #333;
+    line-height: 1.6;
+    padding: 20px;
+}
+
+/* Header */
+header {
+    text-align: center;
+    margin-bottom: 30px;
+}
+
+header h1 {
+    font-size: 2.5em;
+    color: #2e8b57;
+}
+
+header p {
+    font-size: 1.2em;
+    color: #555;
+}
+
+/* Main content */
+main {
+    max-width: 800px;
+    margin: 0 auto;
+}
+
+/* Journal Entry Form */
+.journal-entry form {
+    background: #fff;
+    padding: 20px;
+    border-radius: 8px;
+    box-shadow: 0 2px 4px rgba(0,0,0,0.1);
+    margin-bottom: 40px;
+}
+
+.journal-entry label {
+    display: block;
+    margin: 10px 0 5px;
+    font-weight: bold;
+}
+
+.journal-entry input,
+.journal-entry textarea {
+    width: 100%;
+    padding: 10px;
+    border: 1px solid #ccc;
+    border-radius: 4px;
+    margin-bottom: 15px;
+}
+
+.journal-entry button {
+    background-color: #2e8b57;
+    color: #fff;
+    border: none;
+    padding: 10px 15px;
+    border-radius: 4px;
+    cursor: pointer;
+    font-size: 1em;
+}
+
+.journal-entry button:hover {
+    background-color: #246b45;
+}
+
+/* Journal Logs */
+.journal-logs .entry {
+    background: #e9f5f0;
+    padding: 15px;
+    border-left: 5px solid #2e8b57;
+    margin-bottom: 20px;
+    border-radius: 4px;
+}
+
+/* Footer */
+footer {
+    text-align: center;
+    margin-top: 50px;
+    color: #777;
+    font-size: 0.9em;
+}
+
+
+
